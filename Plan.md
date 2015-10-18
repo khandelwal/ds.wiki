@@ -49,12 +49,15 @@ What is the desired timeframe for these resources to be on board?
 
 ### Meetings/workshops
 
+* Meeting with HR at partner agency to discuss the process to process candidates against hiring vehicles and discuss application of veteran's preference. 
+
 ### Deliverables
 
 * Client agency position description.
 * Client agency memo to create a fellowship (Use of Schedule A(r) to hire).
 * Shared understanding of when the team is onboard.
-* Client agency gets permission to create and hire a digital services team (internally). 
+* Client agency gets permission to create and hire a digital services team (internally).
+* A map/diagram of the process to process candidates against hiring vehicles (map reflects veteran's preference)
 
 ### Success metrics
 
