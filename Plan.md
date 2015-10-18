@@ -1,6 +1,13 @@
 # Organizational/foundational planning
 
+## Goals
+
+* Figure out where the team will live (organizationally), and any other stakeholders the team will need to interact with. 
+
 ## Questions/assumptions
+
+Who is the executive stakeholder for this team? 
+With whom will these resources need to interact to be successful? 
 
 ## Process
 
@@ -8,11 +15,19 @@
 
 ## Deliverables
 
+* An organizational chart that shows where the team sits in the TSA, and how it's initial members are organized. 
+
 ## Success metrics
 
 # Hiring vehicles and performance profiles
 
+## Goals 
+
+Determine the legal and financial aspects of hiring a digital services team. 
+
 ## Questions/assumptions
+
+
 
 ## Process
 
