@@ -16,7 +16,7 @@ With whom will these resources need to interact to be successful?
 
 ### Deliverables
 
-* An organizational chart that shows where the team sits in the TSA, and how it's initial members are organized. 
+* An organizational chart that shows where the team sits at the client agency, and how it's initial members are organized. 
 
 ### Success metrics
 
