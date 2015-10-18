@@ -95,6 +95,7 @@ What are we calling this? A design + technology fellowship? A digital services t
 
 * A MVP version of a recruiting page on a staging location on the web
 * A map of the publishing and approval process for the client agency (also identify areas where the executive sponsor for the team can speed up the process)
+* A communications plan to amplify the creation of the digital services team (aimed at driving potential hires to apply)
 
 
 
