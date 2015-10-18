@@ -14,9 +14,14 @@ With whom will these resources need to interact to be successful?
 
 ### Meetings/workshops
 
+* Workshop to determine and refine the assumptions on how the digital services team will work. It will answer the following questions: What does success for this team look like? What kinds of projects will the team work on? 
+
 ### Deliverables
 
 * An organizational chart that shows where the team sits at the client agency, and how it's initial members are organized. 
+
+* A list of clear success metrics for the digital services team. 
+* A brainstormed list of the potential problems the digital services team can work on. 
 
 ### Success metrics
 
