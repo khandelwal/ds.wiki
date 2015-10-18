@@ -22,11 +22,11 @@ With whom will these resources need to interact to be successful?
 
 # Hiring vehicles and performance profiles
 
-## Goals 
+### Goals 
 
 Determine the legal and financial aspects of hiring a digital services team. Also, determine the size and composition of the initial team. 
 
-## Questions/assumptions
+### Questions/assumptions
 
 What are the GS-grade ranges for each position?
 
@@ -36,40 +36,43 @@ Must all resources work in DC? Any telework opportunities?
 
 What is the desired timeframe for these resources to be on board? 
 
-## Process
+### Process
 
 - [ ] 18F provides position descriptions for PIF, 18F innovation specialist
 - [ ] 18F provides an example memo to create a digital fellowship (and use Schedule A(r))
 - [ ] Create a map of the process required for the agency to authorize the creation of a digital services team. 
-## Meetings/workshops
 
-## Deliverables
+### Meetings/workshops
+
+### Deliverables
 
 * Client agency position description.
 * Client agency memo to create a fellowship (Use of Schedule A(r) to hire).
 * Shared understanding of when the team is onboard.
 * Client agency gets permission to create and hire a digital services team (internally). 
 
-## Success metrics
+### Success metrics
 
-# Tactical 
-## Questions/assumptions
+# Tactical
 
-## Process
+### Questions/assumptions
 
-## Meetings/workshops
+### Process
 
-## Deliverables
+### Meetings/workshops
 
-## Success metrics
+### Deliverables
+
+### Success metrics
+
 # Recruiting
 
-## Questions/assumptions
+### Questions/assumptions
 
-## Process
+### Process
 
-## Meetings/workshops
+### Meetings/workshops
 
-## Deliverables
+### Deliverables
 
-## Success metrics
+### Success metrics
