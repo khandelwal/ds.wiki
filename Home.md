@@ -1,17 +1,17 @@
 A plan to stand up a digital services team.
 
-Plan
+[[Plan]]
 
 [[Source]]
 
-Evaluate
+[[Evaluate]]
 
-Hire
+[[Hire]]
 
-Get Ready
+[[Get Ready]]
 
-Onboard
+[[Onboard]]
 
-Operate
+[[Operate]]
 
-Continue
+[[Continue Support]]
