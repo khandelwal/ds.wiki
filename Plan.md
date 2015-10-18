@@ -7,6 +7,7 @@
 ## Questions/assumptions
 
 Who is the executive stakeholder for this team? 
+
 With whom will these resources need to interact to be successful? 
 
 ## Process
