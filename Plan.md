@@ -1,24 +1,24 @@
 # Organizational/foundational planning
 
-## Goals
+### Goals
 
 * Figure out where the team will live (organizationally), and any other stakeholders the team will need to interact with. 
 
-## Questions/assumptions
+### Questions/assumptions
 
 Who is the executive stakeholder for this team? 
 
 With whom will these resources need to interact to be successful? 
 
-## Process
+### Process
 
-## Meetings/workshops
+### Meetings/workshops
 
-## Deliverables
+### Deliverables
 
 * An organizational chart that shows where the team sits in the TSA, and how it's initial members are organized. 
 
-## Success metrics
+### Success metrics
 
 # Hiring vehicles and performance profiles
 
