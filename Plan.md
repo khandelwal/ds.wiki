@@ -58,6 +58,7 @@ What is the desired timeframe for these resources to be on board?
 * Shared understanding of when the team is onboard.
 * Client agency gets permission to create and hire a digital services team (internally).
 * A map/diagram of the process to process candidates against hiring vehicles (map reflects veteran's preference)
+* Create a copy of the 18F application form (in a staging location). 
 
 ### Success metrics
 
@@ -98,8 +99,7 @@ What are we calling this? A design + technology fellowship? A digital services t
 
 * A MVP version of a recruiting page on a staging location on the web
 * A map of the publishing and approval process for the client agency (also identify areas where the executive sponsor for the team can speed up the process)
-* A communications plan to amplify the creation of the digital services team (aimed at driving potential hires to apply)
-
+* A communications plan to amplify the creation of the digital services team (aimed at driving potential hires to apply). This can include partner agency communications, as well as those from the digital coalition. 
 
 
 ### Success metrics
