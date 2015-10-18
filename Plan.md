@@ -24,13 +24,22 @@ With whom will these resources need to interact to be successful?
 
 ## Goals 
 
-Determine the legal and financial aspects of hiring a digital services team. 
+Determine the legal and financial aspects of hiring a digital services team. Also, determine the size and composition of the initial team. 
 
 ## Questions/assumptions
 
+What are the GS-grade ranges for each position?
 
+How many slots are anticipated per each position? 
+
+Must all resources work in DC? Any telework opportunities?
+
+What is the desired timeframe for these resources to be on board? 
 
 ## Process
+
+- [ ] 18F provides position descriptions for PIF, 18F innovation specialist
+
 
 ## Meetings/workshops
 
