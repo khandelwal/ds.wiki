@@ -25,7 +25,6 @@ Hire each candidate (set a start date) that passes through the evaluation step i
 ### Deliverables
 
 * Map of the process to hire a candidate. Indicate places where executive sponsor can make the process faster. 
-* A table indicating per position, who's going to do the final interview at the partner agency
 
 ### Success metrics
 
