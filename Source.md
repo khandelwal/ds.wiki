@@ -8,16 +8,16 @@ Engage in an proactive recruiting plan to source candidates into the partner age
 
 ### Process
 
-1. Make team recruiting webpage public (to production). 
-2. Make application form public (to production). 
+1. Make team recruiting webpage public. 
+2. Make application form public. 
 3. Follow communications plan. 
 
 ### Meetings/workshops
 
 ### Deliverables
 
-* Team recruiting page 
-* Application form
+* Team recruiting page is in production 
+* Application form is in production
 * Emails, talks, press releases discussing formation of team (and solicitation of candidates). 
 
 ### Success metrics
