@@ -6,7 +6,8 @@ Evaluate in a responsive and timely manner each candidate that enters the applic
 
 ### Questions/assumptions
 
-Discuss application of veteran's preference. 
+* Discuss application of veteran's preference.
+* Who will be on the final interview panels for each position from TSA? Interview panel is 90 minutes, and will include up to 3 people per position type. 
 
 ### Process
 
