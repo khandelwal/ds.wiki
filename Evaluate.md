@@ -35,3 +35,4 @@ Discuss application of veteran's preference.
 
 * Number of candidates that move through the pipeline. 
 * Average time from submission to resume review. 
+* Average time from resume review to scheduled first interview. 
