@@ -1,3 +1,9 @@
+During this phase, candidates are put through a sequence of evaluation steps which include resume review, multiple interviews and involve both 18F subject matter experts and representatives from the partner agency.  
+
+### Goals
+
+Evaluate in a responsive and timely manner each candidate that enters the application system, and move onwards to the next step (accept, reject). 
+
 ### Questions/assumptions
 
 Discuss application of veteran's preference. 
@@ -15,6 +21,7 @@ Discuss application of veteran's preference.
 
 * Workshop to determine what rubric to use, and questions to ask
 * Meeting to discuss the application of veteran's preference. 
+* Meeting/workshop to craft the text of emails for accepting/rejecting candidates. 
 
 * Resume evaluations
 * Interviews
@@ -22,6 +29,9 @@ Discuss application of veteran's preference.
 
 ### Deliverables
 
+- [ ] A plan of the interview process (what are the stages are candidate goes through) is documented and subsequently accepted by the partner agency. 
+
 ### Success metrics
 
-* Number of candidates that move to hiring stage
+* Number of candidates that move through the pipeline. 
+* Average time from submission to resume review. 
