@@ -9,13 +9,12 @@ Hire each candidate (set a start date) that passes through the evaluation step i
 * What level of security is required for each position?
 * How long does the security process typically take? 
 * What is required of the candidate?
-
  
 ### Process
 
-* Offer extension and negotiation
-* Background check  
-* Verification and start date
+* Offer extension and negotiation (performed by partner agency HR)
+* Background check (performed by partner agency physical security)
+* Verification and start date (performed by partner agency HR)
 
 ### Meetings/workshops
 
@@ -28,4 +27,4 @@ Hire each candidate (set a start date) that passes through the evaluation step i
 
 ### Success metrics
 
-Hire all candidates that have been successfully evaluated. 
+Hire all candidates that have been successfully evaluated (and have passed the security checks). 
