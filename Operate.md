@@ -4,6 +4,8 @@ The team will also be responsible for recruiting new members of the team (expand
 
 ### Goals
 
+18F works with the founding team to introduce them to the recruiting and evaluating process. 
+
 ### Questions/assumptions
 
 ### Process
@@ -11,5 +13,7 @@ The team will also be responsible for recruiting new members of the team (expand
 ### Meetings/workshops
 
 ### Deliverables
+
+-[ ] Regular blog posts/articles of the successes and lessons learned of the digital services team. 
 
 ### Success metrics
