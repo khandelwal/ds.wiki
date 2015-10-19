@@ -1,3 +1,7 @@
+[[Foundational-planning]]
+[[Hiring-legal]]
+[[Recruiting]]
+
 # Organizational/foundational planning
 
 ### Goals
@@ -59,18 +63,6 @@ What is the desired timeframe for these resources to be on board?
 * Client agency gets permission to create and hire a digital services team (internally).
 * A map/diagram of the process to process candidates against hiring vehicles (map reflects veteran's preference)
 * Create a copy of the 18F application form (in a staging location). 
-
-### Success metrics
-
-# Tactical
-
-### Questions/assumptions
-
-### Process
-
-### Meetings/workshops
-
-### Deliverables
 
 ### Success metrics
 
