@@ -1,5 +1,5 @@
-[[Foundational-planning]]
-[[Hiring-legal]]
+[[Foundational]]
+[[Hiring-vehicles]]
 [[Recruiting]]
 
 # Organizational/foundational planning
