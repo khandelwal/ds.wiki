@@ -3,7 +3,9 @@
 ### Questions/assumptions
 
 Branding: 
+
 What's TSA's unique selling proposition? Why would someone join TSA vs. anywhere else? 
+
 What are we calling this? A design + technology fellowship? A digital services team? 
 
 ### Process
