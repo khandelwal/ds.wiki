@@ -1,5 +1,7 @@
 ### Questions/assumptions
 
+Discuss application of veteran's preference. 
+
 ### Process
 
 1. Evaluate resumes (18F SMEs)
@@ -12,6 +14,8 @@
 ### Meetings/workshops
 
 * Workshop to determine what rubric to use, and questions to ask
+* Meeting to discuss the application of veteran's preference. 
+
 * Resume evaluations
 * Interviews
 * Final matching interviews
