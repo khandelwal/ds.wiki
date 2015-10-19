@@ -14,6 +14,6 @@ The team will also be responsible for recruiting new members of the team (expand
 
 ### Deliverables
 
--[] Regular blog posts/articles of the successes and lessons learned of the digital services team. 
+- [] Regular blog posts/articles of the successes and lessons learned of the digital services team. 
 
 ### Success metrics
