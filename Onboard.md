@@ -1,6 +1,8 @@
+On-boarding is the process of making the digital services team comfortable within their agency, and well as ensuring that they are all on the same page about working together. 
+
 ### Goals
 
-The goal of the on-boarding phase is the engage in forms management, as well as consider the assimilation and socialization of the team. 
+New members of the digital services team are introduced to the partner agency, and the current projects in an efficient manner. 
 
 ### Questions/assumptions
 
