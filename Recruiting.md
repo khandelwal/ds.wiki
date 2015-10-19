@@ -12,14 +12,24 @@ What are we calling this? A design + technology fellowship? A digital services t
 
 * Determine the branding for the digital services team 
 * Determine the communications plan (for recruitment)
-* Develop the first iteration of a recruiting page for the digital services team
 * Determine the process to publish the recruiting page at the client agency. 
+
+Recruiting page: 
+
+* Design studio for recruiting page
+* Elicit messages that can be used to attract people to the partner agency
+* Create a (paper) prototype
+* Test paper prototype 
+* Get messaging approved by the appropriate channels in the partner agencies. 
+* Create a second iteration of the page
+* Test the second iteration
+
 
 ### Meetings/workshops
 
 * Design studio for recruiting page
-* Test a (paper) prototype of the recruiting page with 3 - 4 new hires to the digital coalition. 
-* Test a second iteration with an additional 3 - 4 new hires. 
+* Testing a (paper) prototype of the recruiting page with 3 - 4 new hires to the digital coalition.
+* Testing a second iteration with an additional 3 - 4 new hires. 
 
 ### Deliverables
 
