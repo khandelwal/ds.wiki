@@ -30,6 +30,8 @@ Evaluate in a responsive and timely manner each candidate that enters the applic
 ### Deliverables
 
 - [ ] A plan of the interview process (what are the stages are candidate goes through) is documented and subsequently accepted by the partner agency. 
+- [ ] A table indicating per position, who's going to do the final interview at the partner agency
+
 
 ### Success metrics
 
