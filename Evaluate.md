@@ -22,7 +22,6 @@ Discuss application of veteran's preference.
 * Workshop to determine what rubric to use, and questions to ask
 * Meeting to discuss the application of veteran's preference. 
 * Meeting/workshop to craft the text of emails for accepting/rejecting candidates. 
-
 * Resume evaluations
 * Interviews
 * Final matching interviews
