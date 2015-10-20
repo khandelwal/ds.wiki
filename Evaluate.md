@@ -20,7 +20,7 @@ Evaluate in a responsive and timely manner each candidate that enters the applic
 
 ### Meetings/workshops
 
-* Workshop to determine what rubric to use, and questions to ask
+* Workshop to determine what rubric to use, and questions to ask. Ensure that the rubric maps to the position descriptions (especially if the agency descriptions are custom). 
 * Meeting to discuss the application of veteran's preference. 
 * Meeting/workshop to craft the text of emails for accepting/rejecting candidates. 
 * Resume evaluations
@@ -30,6 +30,7 @@ Evaluate in a responsive and timely manner each candidate that enters the applic
 ### Deliverables
 
 - [ ] A plan of the interview process (what are the stages are candidate goes through) is documented and subsequently accepted by the partner agency. 
+- [ ] If necessary, a new rubric for candidate evaluation. 
 - [ ] A table indicating per position, who's going to do the final interview at the partner agency
 
 
