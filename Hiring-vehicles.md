@@ -26,10 +26,10 @@ What is the desired timeframe for these resources to be on board?
 
 ### Deliverables
 
-* Client agency position description.
-* Client agency memo to create a fellowship (Use of Schedule A(r) to hire).
+* Partner agency position description.
+* Partner agency memo to create a fellowship (Use of Schedule A(r) to hire).
 * Shared understanding of when the team is onboard.
-* Client agency gets permission to create and hire a digital services team (internally).
+* Partner agency gets permission to create and hire a digital services team (internally).
 * A map/diagram of the process to process candidates against hiring vehicles (map reflects veteran's preference)
 * Create a copy of the 18F application form (in a staging location). 
 
